@@ -1,0 +1,54 @@
+# Konfigurasi Deteksi Penyakit Daun Jagung
+# Ubah di sini tanpa mengedit kode.
+
+model:
+  # Default: model ResNet50 Hugging Face, dokumentasi pemuatannya lengkap.
+  # 38 kelas, termasuk 4 kelas jagung.
+  name: "mesabo/agri-plant-disease-resnet50"
+  backend: "transformers"  # transformers | timm
+  # Dipakai hanya kalau backend = "timm".
+  # Contoh ConvNeXt sesuai ringkasan proyek:
+  timm_model: "convnext_tiny"
+  timm_pretrained: true
+  timm_num_classes: 4
+  # Opsi ConvNeXt khusus jagung (riset 9 Des 2026):
+  # repo timm/fastai: "Luna-Skywalker/corn_dtect"
+  # Halaman modelnya minim dokumentasi pemuatan, jadi jangan jadikan
+  # default sebelum file bobotnya diperiksa manual di models/.
+  timm_hf_repo: "Luna-Skywalker/corn_dtect"
+
+  # Hanya prediksi dengan confidence >= threshold yang dianggap yakin.
+  # Di bawah itu, tampilkan peringatan "kurang yakin, foto ulang".
+  confidence_threshold: 0.60
+  topk: 3
+
+webcam:
+  camera_index: 0
+  # jeda antar prediksi (detik), supaya CPU tidak panas
+  interval_sec: 1.0
+  width: 640
+  height: 480
+
+yolo:
+  # Bobot YOLO bawaan BUKAN model penyakit jagung.
+  # Ganti dengan best.pt hasil training sendiri untuk penyakit jagung.
+  weights: "models/best.pt"
+  conf: 0.25
+  imgsz: 640
+  # Dipakai Mode 1 (kamera realtime YOLO) kalau --camera tidak diisi.
+  camera_index: 0
+
+app:
+  # Web 2 mode YOLO: python main.py app  ->  http://127.0.0.1:5000
+  host: "127.0.0.1"
+  port: 5000
+
+paths:
+  data_contoh: "data/contoh"
+  data_lapangan: "data/lapangan"
+  data_uji: "data/uji"
+  results: "results"
+
+# Umur tanaman yang disarankan untuk foto (HST = Hari Setelah Tanam)
+foto_hst_min: 21
+foto_hst_max: 56

@@ -1,0 +1,29 @@
+# Inti - Tahap 1
+torch>=2.0
+torchvision>=0.15
+transformers>=4.35
+timm>=0.9
+pillow>=10.0
+numpy>=1.24
+opencv-python>=4.8
+pyyaml>=6.0
+
+# Tahap 2 - YOLO (opsional, bisa di-comment kalau tidak dipakai)
+ultralytics>=8.0
+
+# Web 2 mode YOLO (app.py / main.py app)
+flask>=3.0
+
+# Evaluasi & util
+scikit-learn>=1.3
+pandas>=2.0
+tqdm>=4.66
+
+# Dataset ringan (pilih salah satu, lihat docs/dataset.md)
+datasets>=2.14
+kagglehub>=0.3
+# agml>=0.7  # opsional, library khusus pertanian
+
+# API saja, tanpa unduh dataset / model (lihat src/api_client.py)
+requests>=2.31
+huggingface_hub>=0.24

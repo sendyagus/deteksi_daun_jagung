@@ -1,0 +1,9 @@
+# path di-resolve ultralytics terhadap cwd (root proyek),
+# jadi train/val/test ditulis relatif ke root proyek.
+path: .
+train: data-yolo/train/images
+val: data-yolo/val/images
+test: data-yolo/test/images
+
+nc: 3
+names: [karat, bercak_abu_abu, hawar]

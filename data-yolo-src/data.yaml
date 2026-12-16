@@ -1,0 +1,10 @@
+# Ultralytics YOLO dataset configuration for PlantDoc-corrected
+# Cleaned and standardized by KeenForge (https://github.com/KeenForgeAI)
+
+path: .
+train: images/train
+val: images/val
+test: images/test
+
+nc: 29
+names: ['Apple Leaf', 'Apple Rust Leaf', 'Apple Scab Leaf', 'Bell Pepper Leaf', 'Bell Pepper Leaf Spot', 'Blueberry Leaf', 'Cherry Leaf', 'Corn Gray Leaf Spot', 'Corn Leaf Blight', 'Corn Rust Leaf', 'Grape Leaf', 'Grape Leaf Black Rot', 'Peach Leaf', 'Potato Leaf', 'Potato Leaf Early Blight', 'Potato Leaf Late Blight', 'Raspberry Leaf', 'Soybean Leaf', 'Squash Powdery Mildew Leaf', 'Strawberry Leaf', 'Tomato Early Blight Leaf', 'Tomato Leaf', 'Tomato Leaf Bacterial Spot', 'Tomato Leaf Late Blight', 'Tomato Leaf Mosaic Virus', 'Tomato Leaf Yellow Virus', 'Tomato Mold Leaf', 'Tomato Septoria Leaf Spot', 'Tomato Two Spotted Spider Mites Leaf']
