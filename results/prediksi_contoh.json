@@ -1,0 +1,37 @@
+{
+  "image": "data/contoh/karat_contoh.jpg",
+  "model": "mesabo/agri-plant-disease-resnet50",
+  "backend": "transformers",
+  "threshold": 0.6,
+  "topk": [
+    {
+      "label_en": "Corn_(maize)___Common_rust_",
+      "nama_id": "Karat daun",
+      "confidence_pct": 98.34,
+      "gejala": "Bintik kecil cokelat kemerahan seperti serbuk karat",
+      "waktu": "5-9 minggu"
+    },
+    {
+      "label_en": "Squash___Powdery_mildew",
+      "nama_id": "Squash___Powdery_mildew",
+      "confidence_pct": 0.8,
+      "gejala": "-",
+      "waktu": "-"
+    },
+    {
+      "label_en": "Tomato___healthy",
+      "nama_id": "Tomato___healthy",
+      "confidence_pct": 0.18,
+      "gejala": "-",
+      "waktu": "-"
+    }
+  ],
+  "peringatan": null,
+  "prediksi_utama": {
+    "label_en": "Corn_(maize)___Common_rust_",
+    "nama_id": "Karat daun",
+    "confidence_pct": 98.34,
+    "gejala": "Bintik kecil cokelat kemerahan seperti serbuk karat",
+    "waktu": "5-9 minggu"
+  }
+}

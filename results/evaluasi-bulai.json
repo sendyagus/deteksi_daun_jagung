@@ -1,0 +1,73 @@
+{
+  "backbone": "mesabo/agri-plant-disease-resnet50 (dibekukan, fitur pooler 2048-d)",
+  "kepala": "LogisticRegression(C=0.5, class_weight='balanced') atas fitur terstandarisasi",
+  "threshold": 0.8,
+  "n_train": 418,
+  "n_val": 76,
+  "test": {
+    "n": 120,
+    "akurasi": 0.8917,
+    "bulai_recall": 0.825,
+    "bukan_bulai_recall": 0.925,
+    "balanced_accuracy": 0.875,
+    "TP": 33,
+    "TN": 74,
+    "FP": 6,
+    "FN": 7
+  },
+  "test_bulai": {
+    "n": 40,
+    "akurasi": 0.825,
+    "bulai_recall": 0.825,
+    "bukan_bulai_recall": 0.0,
+    "balanced_accuracy": 0.4125,
+    "TP": 33,
+    "TN": 0,
+    "FP": 0,
+    "FN": 7
+  },
+  "test_bukan_bulai_rgb": {
+    "n": 40,
+    "akurasi": 0.875,
+    "bulai_recall": 0.0,
+    "bukan_bulai_recall": 0.875,
+    "balanced_accuracy": 0.4375,
+    "TP": 0,
+    "TN": 35,
+    "FP": 5,
+    "FN": 0
+  },
+  "test_bukan_bulai_agml": {
+    "n": 40,
+    "akurasi": 0.975,
+    "bulai_recall": 0.0,
+    "bukan_bulai_recall": 0.975,
+    "balanced_accuracy": 0.4875,
+    "TP": 0,
+    "TN": 39,
+    "FP": 1,
+    "FN": 0
+  },
+  "test_moderat": {
+    "n": 40,
+    "akurasi": 0.6,
+    "bulai_recall": 0.55,
+    "bukan_bulai_recall": 0.65,
+    "balanced_accuracy": 0.6,
+    "TP": 11,
+    "TN": 13,
+    "FP": 7,
+    "FN": 9
+  },
+  "uji_tahap1": {
+    "n": 32,
+    "akurasi": 1.0,
+    "bulai_recall": 0.0,
+    "bukan_bulai_recall": 1.0,
+    "balanced_accuracy": 0.5,
+    "TP": 0,
+    "TN": 32,
+    "FP": 0,
+    "FN": 0
+  }
+}
